@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Registration</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body class="text-center bg-info p-5">
+        <div class="row justify-content-center">
+            <h1 class="text-center bg-warning rounded-5 ps-3 pe-3 w-auto">STORE</h1>
+            <p class="text-center emphasis">The totally real store</p>
+            <form class="bg-light rounded-5 w-auto p-3" action="/register" method="POST">
+                <h3>Registration</h3>
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required><br><br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required><br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" name="firstName" required><br><br>
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" name="lastName" required><br><br>
+                <input type="hidden" id="role" name="role" value="CUSTOMER"><br><br>
+                <button type="submit">Register New User</button>
+            </form>
+            <div>
+                <p>Already have an account? <a href="/">Login here</a>.</p>
+            </div>
+        </div>
+    </body>
+</html>
